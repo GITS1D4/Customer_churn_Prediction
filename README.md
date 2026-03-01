@@ -87,16 +87,16 @@ A sample prediction is demonstrated through the main execution pipeline.
 ## ▶️ How to Run the Project
 
 ### 1️⃣ Create and activate a virtual environment
-```bash
+
 python -m venv venv
 venv\Scripts\activate      # Windows
 
 ### 2️⃣ Install dependencies
-```bash
+
 pip install -r requirements.txt
 
 ### 3️⃣ Run the complete pipeline
-```bash
+
 python main.py
 
 ### Execution Flow
