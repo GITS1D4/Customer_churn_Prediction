@@ -99,33 +99,37 @@ pip install -r requirements.txt
 ```bash
 python main.py
 
-## Execution Flow
+### Execution Flow
+- Displays exploratory data analysis (EDA) visualizations  
+- Generates the processed dataset  
+- Trains the machine learning model  
+- Shows confusion matrix and ROC curve  
+- Saves the trained model  
+- Outputs a churn prediction  
 
-- Displays EDA visualizations
-- Generates processed dataset
-- Trains the machine learning model
-- Shows confusion matrix and ROC curve
-- Saves the trained model
-- Outputs a churn prediction
+---
 
 ## 📌 Key Learning Outcomes
+- Understanding real-world churn prediction problems  
+- Performing exploratory data analysis  
+- Feature engineering and preprocessing  
+- Model training and evaluation  
+- Structuring production-ready machine learning projects  
 
-- Understanding real-world churn prediction problems
-- Performing exploratory data analysis
-- Feature engineering and preprocessing
-- Model training and evaluation
-- Structuring production-ready ML projects
+---
 
 ## 🚀 Future Enhancements
+- Save and reuse encoders for real-time prediction  
+- Perform hyperparameter tuning for better model performance  
+- Deploy the model as a web application using Flask or Streamlit  
+- Add cross-validation and feature importance analysis  
 
-- Save and reuse encoders for real-time prediction
-- Hyperparameter tuning for better performance
-- Deploy as a web application using Flask or Streamlit
-- Add cross-validation and feature importance analysis
+---
 
-🧑‍💼 Author
+## 🧑‍💼 Author
+**Rohini Sharanya P**  
+Machine Learning & Data Science Enthusiast  
 
-Rohini Sharanya P
-Machine Learning & Data Science Enthusiast
+---
 
 ⭐ If you find this project useful, feel free to star the repository!
